@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FullSearch — User Manual</title>
+  <meta name="description" content="FullSearch 1.0.0 user manual: overview, quick start, reference, safety and privacy.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- ===== Top header: title + language dropdown ===== -->
+  <header class="topbar">
+    <div class="topbar-brand">
+      <div class="brand-text">
+        <h1 id="brand-title">FullSearch</h1>
+        <p id="brand-sub" class="muted">User Manual · v1.0.0</p>
+      </div>
+    </div>
+    <div class="topbar-tools">
+      <span class="lang-label" id="lang-label">Language</span>
+      <button type="button" id="lang-toggle" class="lang-toggle" aria-haspopup="true" aria-expanded="false">English</button>
+      <div id="lang-menu" class="lang-menu" hidden>
+        <div id="lang-grid" class="lang-grid" role="menu" aria-label="Language"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Body: left nav + right content ===== -->
+  <div class="layout">
+    <aside class="sidebar">
+      <nav id="nav" aria-label="Manual navigation"></nav>
+      <div class="sidebar-footer" id="sidebar-footer"></div>
+    </aside>
+    <main class="content" id="content" tabindex="-1">
+      <div class="content-inner" id="content-inner"></div>
+    </main>
+  </div>
+
+  <script src="content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
